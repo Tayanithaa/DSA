@@ -4,5 +4,6 @@ class Solution(object):
         :type s: str
         :rtype: int
         """
-        count = s.split()[-1]
-        return len(count)
+        c=s.split()
+        s=c[-1]
+        return len(s)
